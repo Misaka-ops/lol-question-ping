@@ -1,5 +1,7 @@
 # LOL Question Ping / LOL 问号 Ping
 
+[中文说明](README_CN.md)
+
 A fun Windows desktop tool inspired by League of Legends' question mark ping.
 
 Hold **Ctrl + Alt** and **swipe mouse right** to trigger a "?" ping animation with sound effect at your cursor position — works anywhere on screen.
